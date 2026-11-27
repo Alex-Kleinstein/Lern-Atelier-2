@@ -45,9 +45,12 @@ Heute habe ich beim Modul 320 die einzelnen Powerpoints nochmal durchgeschaut un
 Heute habe für das Modul 320 gelernt und habe mich mit der Objekt Orientiereten Programmierung ausseinander gesetzt. Und konnte alle Essentiellen dinge erlernen.
 
 ## Tagesplanungen
-- Gitlab 
-- Notenbeschbrechung 
-- Mit Herr. Thut sprechen über Verküzte Prüfungszeit
+- Gitlab am Modul arbeiten 
+- an der Dokumentation von 426 arbeiten
+
+
+## Reflektion
+Ich habe heute an dem Modul 426 gearbeitet und habe geschaut das ess funktioniert.
 
 ## Lernperiode Reflexion
 Heute habe ich mir ein wenig die Gitlab Comments angeschait was sie tun und was sie machen.
