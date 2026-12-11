@@ -47,12 +47,19 @@ Heute habe für das Modul 320 gelernt und habe mich mit der Objekt Orientiereten
 ## Tagesplanungen
 - Gitlab am Modul arbeiten 
 - an der Dokumentation von 426 arbeiten
-
-
 ## Reflektion
 Ich habe heute an dem Modul 426 gearbeitet und habe geschaut das ess funktioniert.
 
+### Planung 11.12.2026
+- [X] Neues Nutzerprofil für retter.ch einrichten.
+- [X] Definieren welche Materialen für welche Produkte verwendet werden. 
+
+## Reflektion 
+Heute habe ich das neue Nutzerprofil für retter.ch erstellt das ich in der Schule an meinem neuen Projekt arbeiten kann dabei habe ich
+mich bei allen nötigen Anwendungen eingelogt. Anschliessend habe ich für das Zukünftige Projekt noch definiert welche Materialien für welche Produkte 
+gebraucht werden und wie diese kompositionen zusammenpassen. Ich konnte die arbeit relativ leicht ausführen da wir in letzter Zeit unsere Prozesse optimieren.
+
 ## Lernperiode Reflexion
-Heute habe ich mir ein wenig die Gitlab Comments angeschait was sie tun und was sie machen.
+
 
 
