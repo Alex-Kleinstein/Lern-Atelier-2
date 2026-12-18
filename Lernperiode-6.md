@@ -59,7 +59,7 @@ Heute habe ich das neue Nutzerprofil für retter.ch erstellt das ich in der Schu
 mich bei allen nötigen Anwendungen eingelogt. Anschliessend habe ich für das Zukünftige Projekt noch definiert welche Materialien für welche Produkte 
 gebraucht werden und wie diese kompositionen zusammenpassen. Ich konnte die arbeit relativ leicht ausführen da wir in letzter Zeit unsere Prozesse optimieren.
 
-### Planung 11.12.2026
+### Planung 18.12.2026
 - [X] Gespräch führen & auswerten für Lagersystem Projekt
 - [X] Mockup Entwurf für Applikation erstellen
 
