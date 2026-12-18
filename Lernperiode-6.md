@@ -59,6 +59,14 @@ Heute habe ich das neue Nutzerprofil für retter.ch erstellt das ich in der Schu
 mich bei allen nötigen Anwendungen eingelogt. Anschliessend habe ich für das Zukünftige Projekt noch definiert welche Materialien für welche Produkte 
 gebraucht werden und wie diese kompositionen zusammenpassen. Ich konnte die arbeit relativ leicht ausführen da wir in letzter Zeit unsere Prozesse optimieren.
 
+### Planung 11.12.2026
+- [X] Gespräch führen & auswerten für Lagersystem Projekt
+- [X] Mockup Entwurf für Applikation erstellen
+
+## Reflektion 
+Heute habe ich das Gespräch welches ich geführt habe ausgewertet und daraus ein erstes Entwurfsmockup erstellt. Das Mockup beinhaltet schon die Seite Home die eine Übersicht auf die anderen Seite. Es gibt bereits 
+die Seite Bestellungen, Lager sowie die Craft-Seite. Dieses Mockup werde ich dem Kunden vorzeigen um daran noch änderungen vornehmen zu können und aber auch um die Programmanforderungen zu definieren. 
+
 ## Lernperiode Reflexion
 
 
